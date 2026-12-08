@@ -1,0 +1,8 @@
+{
+  "model": "C:/models/qwen3.5-4b",
+  "params": 4205751296,
+  "tokens_generated": 20,
+  "wall_seconds": 237.81,
+  "tok_per_sec": 0.08,
+  "output": "```python\ndef fib(n: int) -> int:\n    \"\"\"\n    Returns the nth"
+}

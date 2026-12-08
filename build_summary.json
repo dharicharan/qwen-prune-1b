@@ -1,0 +1,50 @@
+{
+  "tag": "k0",
+  "model_id": "Qwen/Qwen3.5-4B",
+  "kept_layers": [
+    0,
+    1,
+    2,
+    3,
+    28,
+    29,
+    30,
+    31
+  ],
+  "ffn_width_requested": 3840,
+  "ffn_width_actual": 3840,
+  "build_notes": "FFN sliced to 3840 using bundled ffn_scores.json (path=/content/qwen-prune-1b/kaggle_run/ffn_scores.json)",
+  "out_dir": "/kaggle/working/k0",
+  "manifest": {
+    "source": "/kaggle/working/hf_cache",
+    "kept_layers": [
+      0,
+      1,
+      2,
+      3,
+      28,
+      29,
+      30,
+      31
+    ],
+    "num_layers": 8,
+    "layer_types": [
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention"
+    ],
+    "intermediate_size": 3840,
+    "fixed_embedding_params": 635699200,
+    "params": 1197912704,
+    "tensors_copied": 108,
+    "vision_tower_dropped": true,
+    "mtp_head_dropped": true,
+    "build_notes": "FFN sliced to 3840 using bundled ffn_scores.json (path=/content/qwen-prune-1b/kaggle_run/ffn_scores.json)"
+  },
+  "phase": "build"
+}

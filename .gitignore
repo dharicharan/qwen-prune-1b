@@ -1,0 +1,6 @@
+hf_cache/
+checkpoints/
+k0/
+*.zip
+__pycache__/
+*.pyc
